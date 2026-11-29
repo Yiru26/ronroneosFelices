@@ -35,16 +35,16 @@ h3 {
 }
 
 h1 {
-    font-size: 3rem;
+    font-size: 1.5rem;
     font-weight: 700;
 }
 
 h2 {
-    font-size: 2.2rem;
+    font-size: 1.3rem;
 }
 
 h3 {
-    font-size: 2rem;
+    font-size: 1.2rem;
 }
 
 /* textos */
@@ -53,7 +53,7 @@ li,
 a {
     font-family: 'Lora', serif;
     color: #63334F;
-    font-size: 1.1rem;
+    font-size: 1rem;
 }
 
 
@@ -67,9 +67,9 @@ ul {
 header {
     background-color: #F8E5D9;
     display: flex;
-    justify-content: column;
+    flex-direction: column;
     align-items: center;
-    gap: 20 px;
+    gap: 20px;
     padding: 20px;
 }
 
@@ -351,7 +351,8 @@ header {
         gap: 40px;
     }
 
-    .sec-content>* {
+    .pareja-foto,
+    .parejatexto {
         flex: 1;
         width: auto;
     }
