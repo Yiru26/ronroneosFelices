@@ -14,9 +14,17 @@ body {
     background-color: #faf6eE;
 }
 
-a {
+a,
+.nav-link {
     color: #63334F;
     text-decoration: none;
+    transition: all 0.5s;
+}
+
+.nav-link:focus {
+    box-shadow: none;
+    outline: 3px solid #63334F;
+    outline-offset: 3px;
 }
 
 /* tamaño del logo*/
@@ -64,7 +72,7 @@ ul {
 
 /* header */
 /* Menu alineado verticalmente */
-header {
+.styled-navbar {
     background-color: #F8E5D9;
     display: flex;
     flex-direction: column;
@@ -84,19 +92,7 @@ header {
     min-width: 0;
 }
 
-/* espacio entre los menu */
-.menu-list {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
 
-}
-
-.menu-list a {
-    display: inline-block;
-    font-weight: 600;
-}
 
 /* Main inicio*/
 .main-button {
@@ -107,12 +103,22 @@ header {
     border-radius: 8px;
     width: fit-content;
     font-size: 1rem;
+    transition: all 0.5s;
 }
 
 .main-button:hover {
     background-color: #7A2855;
     color: #FFFFFF;
 }
+
+.main-button:active {
+    padding: 6px 14px;
+}
+
+.main-button:focus {
+    outline: 3px solid #63334F;
+}
+
 
 /* Ordeno contenido del main*/
 .main-content {
@@ -326,16 +332,13 @@ header {
         font-size: 1.1rem;
     }
 
-    header {
+    .styled-navbar {
         flex-direction: row;
         justify-content: space-between;
         padding: 24px;
     }
 
-    .menu-list {
-        flex-direction: row;
-        gap: 12px;
-    }
+
 
     .main-content {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -371,6 +374,18 @@ header {
             "card5 card5 card5 card6 card6 card6";
         padding: 48px 32px;
     }
+}
+
+/* Carrusel de foto */
+.carousel-caption {
+    background-color: #FFFFFFCC;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: #000000;
 }
 
 /* footer */

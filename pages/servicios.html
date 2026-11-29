@@ -2,6 +2,8 @@
 <html lang="es">
 
 <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nuestros cuidados | Ronroneos Felices</title>
@@ -10,31 +12,40 @@
 
 
 <body>
+
     <header>
-        <div class="logo-title">
-            <figure>
-                <img src="../img/logo-gatito.png" alt="logo de gato" class="logo">
-            </figure>
-            <h1>Ronroneos felices</h1>
-        </div>
-        <nav>
-            <ul class="menu-list">
-                <li>
-                    <a href="../index.html">Inicio</a>
-                </li>
-                <li>
-                    <a href="nosotros.html">Nosotros</a>
-                </li>
-                <li>
-                    <a href="servicios.html">Servicios</a>
-                </li>
-                <li>
-                    <a href="contacto.html">Contacto</a>
-                </li>
-                <li>
-                    <a href="preguntasfrecuentes.html">Preguntas frecuentes</a>
-                </li>
-            </ul>
+        <nav class="navbar navbar-expand-lg styled-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand logo-title" href="../index.html">
+                    <figure>
+                        <img src="../img/logo-gatito.png" alt="logo de gato" class="logo">
+                    </figure>
+                    Ronroneos felices
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./servicios.html">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./preguntasfrecuentes.html">Preguntas Frecuentes</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main>
@@ -51,34 +62,109 @@
                         salida,
                         nosotros cuidamos sus ronroneos!</p>
                 </div>
-                <figure class="main-img-container">
+                <!-- <figure class="main-img-container">
                     <img src="../img/gato jugando.jpg" alt="Gato naranja jugando con un juguete de plumas de colores"
                         class="main-img" />
                     <figcaption> Naranjoso jugando muy feliz </figcaption>
-                </figure>
+                </figure> -->
+                <div class="main-img-container">
 
 
-                <ul class="content">
-                    <li class="list-servicios">
-                        <h3 class="content-title">Su comida de siempre y agua fresquita</h3>
-                        <p>Seguimos las porciones y los horarios que nos indiques. Si le gusta comer en un lugar
-                            tranquilo o tiene un plato favorito, contanos. También renovamos el agua y dejamos sus
-                            platos limpios para la próxima comida.</p>
-                    </li>
-                    <li class="list-servicios">
-                        <h3 class="content-title">Un arenero limpio, como le gusta</h3>
-                        <p>En cada visita retiramos los residuos del arenero y reponemos la arena si hace falta. Si usa
-                            un tipo de arena en particular o tenés una forma de limpiarlo, seguimos tus indicaciones.
-                        </p>
-                    </li>
-                    <li class="list-servicios">
-                        <h3 class="content-title">Juegos, mimos o una siesta acompañada</h3>
-                        <p>Cada gato elige cómo pasar el rato. Si aparece con su juguete favorito, jugamos. Si se acerca
-                            a pedir mimos, se los damos. Y si prefiere dormir mientras estamos cerca, también es un buen
-                            plan. Después de la visita, te contamos cómo estuvo para que te quedes tranquilo mientras
-                            estás lejos.</p>
-                    </li>
-                </ul>
+                    <div id="carouselExampleCaptions" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+                                aria-label="Slide 5"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="../img/nuestrocuidado1.jpg" class="d-block w-100"
+                                    alt=" Pareja jugando con el gato" />
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Jugamos a su ritmo</h5>
+                                    <p>Seguimos sus ganas de explorar, correr y atrapar su juguete favorito.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/nuestrocuidado2.jpg" class="d-block w-100"
+                                    alt="Pareja preparando comida y agua">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Su rutina, bien cuidada</h5>
+                                    <p>Comida de siempre y agua fresquita, siguiendo tus indicaciones.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/nuestrocuidado3.jpg" class="d-block w-100"
+                                    alt="Pareja cepillando al gato">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Un ratito de mimos</h5>
+                                    <p>Cepillado suave y atención, siempre que disfrute del momento.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/nuestrocuidado4.jpg" class="d-block w-100"
+                                    alt="Pareja acompañando al gato">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Compañía sin apuro</h5>
+                                    <p>A veces, cuidar es simplemente quedarse cerca mientras descansa.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/nuestrocuidado5.jpg" class="d-block w-100"
+                                    alt="Pareja preparando su cama">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Todo listo para descansar</h5>
+                                    <p>Una camita cómoda y sus juguetes cerca para sentirse a gusto.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <ul class="content">
+                        <li class="list-servicios">
+                            <h3 class="content-title">Su comida de siempre y agua fresquita</h3>
+                            <p>Seguimos las porciones y los horarios que nos indiques. Si le gusta comer en un lugar
+                                tranquilo o tiene un plato favorito, contanos. También renovamos el agua y dejamos sus
+                                platos limpios para la próxima comida.</p>
+                        </li>
+                        <li class="list-servicios">
+                            <h3 class="content-title">Un arenero limpio, como le gusta</h3>
+                            <p>En cada visita retiramos los residuos del arenero y reponemos la arena si hace falta. Si
+                                usa
+                                un tipo de arena en particular o tenés una forma de limpiarlo, seguimos tus
+                                indicaciones.
+                            </p>
+                        </li>
+                        <li class="list-servicios">
+                            <h3 class="content-title">Juegos, mimos o una siesta acompañada</h3>
+                            <p>Cada gato elige cómo pasar el rato. Si aparece con su juguete favorito, jugamos. Si se
+                                acerca
+                                a pedir mimos, se los damos. Y si prefiere dormir mientras estamos cerca, también es un
+                                buen
+                                plan. Después de la visita, te contamos cómo estuvo para que te quedes tranquilo
+                                mientras
+                                estás lejos.</p>
+                        </li>
+                    </ul>
+                </div>
             </article>
         </section>
     </main>
@@ -111,6 +197,9 @@
         </ul>
         <p>© 2022. All rights reserved. Yanina Lin for Ronroneos felices</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>

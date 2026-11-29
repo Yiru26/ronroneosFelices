@@ -2,6 +2,8 @@
 <html lang="es">
 
 <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ronroneos felices - Nuestro Sitio Web</title>
@@ -10,30 +12,38 @@
 
 <body>
     <header>
-        <div class="logo-title">
-            <figure>
-                <img src="./img/logo-gatito.png" alt="logo de gato" class="logo">
-            </figure>
-            <h1>Ronroneos felices</h1>
-        </div>
-        <nav>
-            <ul class="menu-list">
-                <li>
-                    <a href="./index.html">Inicio</a>
-                </li>
-                <li>
-                    <a href="./pages/nosotros.html">Nosotros</a>
-                </li>
-                <li>
-                    <a href="./pages/servicios.html">Servicios</a>
-                </li>
-                <li>
-                    <a href="./pages/contacto.html">Contacto</a>
-                </li>
-                <li>
-                    <a href="./pages/preguntasfrecuentes.html"> Preguntas frecuentes</a>
-                </li>
-            </ul>
+        <nav class="navbar navbar-expand-lg styled-navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand logo-title" href="./index.html"">
+                    <figure>
+                        <img src=" ./img/logo-gatito.png" alt="logo de gato" class="logo">
+                    </figure>
+                    Ronroneos felices
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/servicios.html">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/preguntasfrecuentes.html">Preguntas Frecuentes</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main>
@@ -46,25 +56,93 @@
                         que conoce. Nos ocupamos de sus cuidados diarios y le hacemos compañía a su ritmo.</p>
                     <button class=" main-button"> Conoce nuestros servicios</button>
                 </div>
-                <figure class="main-img-container">
+                <!-- <figure class="main-img-container">
                     <img src=".//img/gato-en-sillon.jpg" alt="Un gato semi sentado descansando en un sillon amarillo"
                         class="main-img" />
                     <figcaption> Rufus sentado muy comodo en el sillon</figcaption>
-                </figure>
+                </figure> -->
+                <div class="main-img-container">
+
+
+                    <div id="carouselExampleCaptions" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+                                aria-label="Slide 5"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="./img/fotoinicio1.jpg" class="d-block w-100"
+                                    alt=" Gato naranja estirandose" />
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Un despertar sin apuro</h5>
+                                    <p>Estirarse, tomar sol y disfrutar de la tranquilidad de casa.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/fotoinicio2.jpg" class="d-block w-100" alt="Gato en el sillón">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Su lugar favorito</h5>
+                                    <p>Nada como su propio sillón para sentirse cómodo y seguro.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/fotoinicio3.jpg" class="d-block w-100" alt="Gatito jugando">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>¡Una ronda más!</h5>
+                                    <p>Un juguete, un salto y muchas ganas de divertirse.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/fotoinicio4.jpg" class="d-block w-100" alt="Gato durmiendo">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Hora de una buena siesta</h5>
+                                    <p>Descansar tranquilo también es parte de sentirse cuidado.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./img/fotoinicio5.jpg" class="d-block w-100" alt="Dos gatos juntos">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Mejor acompañados</h5>
+                                    <p>Dos compañeros, un mismo sillón y una tarde para descansar.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
                 <div class="content">
                     <h3 class="content-title">¿Cómo funciona?</h3>
                     <ul class="list-como-funciona">
                         <li>1.Escribinos. Contanos en qué fechas necesitás ayuda y cómo es tu gato.</li>
-                        <li>2.Acordamos los cuidados. Repasamos sus horarios, sus costumbres y lo que necesita en cada
+                        <li>2.Acordamos los cuidados. Repasamos sus horarios, sus costumbres y lo que necesita
+                            en cada
                             visita.</li>
-                        <li>3.Coordinamos las visitas. Acordamos los horarios y te mandamos novedades para que sepas
+                        <li>3.Coordinamos las visitas. Acordamos los horarios y te mandamos novedades para que
+                            sepas
                             cómo está.</li>
                     </ul>
                     <h3 class="content-title">¿Cuándo podés contar con nosotros?</h3>
-                    <p>Ya sea por un viaje, un fin de semana fuera o un día largo de trabajo, podemos pasar a verlo para
+                    <p>Ya sea por un viaje, un fin de semana fuera o un día largo de trabajo, podemos pasar a
+                        verlo para
                         que tenga compañía y mantenga su rutina.</p>
                 </div>
-
             </article>
 
         </section>
@@ -101,7 +179,9 @@
     </footer>
 
 
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
