@@ -21,7 +21,7 @@ a {
 
 /* tamaño del logo*/
 .logo {
-    width: 80px;
+    width: 50px;
     height: auto;
     margin: 0;
 }
@@ -56,52 +56,6 @@ a {
     font-size: 1.1rem;
 }
 
-/* Mobile */
-@media (max-width: 743px) {
-
-    h1 {
-        font-size: 1.5rem;
-    }
-
-    h2 {
-        font-size: 1.3rem;
-    }
-
-    h3 {
-        font-size: 1.2rem;
-    }
-
-    /* textos */
-    p,
-    li,
-    a {
-        font-size: 1rem;
-    }
-}
-
-/* Tablet */
-@media (min-width: 743px) and (max-width: 1023px) {
-
-    h1 {
-        font-size: 1.5rem;
-        font-weight: 700;
-    }
-
-    h2 {
-        font-size: 2.2rem;
-    }
-
-    h3 {
-        font-size: 2rem;
-    }
-
-    /* textos */
-    p,
-    li,
-    a {
-        font-size: 1.2rem;
-    }
-}
 
 /* quitar lista */
 ul {
@@ -113,50 +67,29 @@ ul {
 header {
     background-color: #F8E5D9;
     display: flex;
-    justify-content: space-between;
+    justify-content: column;
     align-items: center;
-    padding: 16px 120px;
-}
-
-/* Mobile */
-@media (max-width: 743px) {
-
-    header {
-        padding: 20px;
-        flex-direction: column;
-        gap: 20px;
-
-    }
-
-    .menu-list {
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-    }
+    gap: 20 px;
+    padding: 20px;
 }
 
 
-/* Tablet */
-@media (min-width: 743px) and (max-width: 1023px) {
-
-    header {
-        padding: 16px 16px;
-        font-size: 1.5rem;
-    }
-
-}
 
 /* titulo y logo juntos */
 .logo-title {
     display: flex;
     align-items: center;
     gap: 8px;
+    text-align: center;
+    min-width: 0;
 }
 
 /* espacio entre los menu */
 .menu-list {
     display: flex;
-    gap: 16px;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 
 }
 
@@ -176,51 +109,32 @@ header {
     font-size: 1rem;
 }
 
+.main-button:hover {
+    background-color: #7A2855;
+    color: #FFFFFF;
+}
+
 /* Ordeno contenido del main*/
 .main-content {
     display: grid;
-    grid-template-areas: "info img"
-        "content content";
-    padding: 60px 120px;
-    gap: 60px;
-    justify-content: space-between;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "info"
+        "img"
+        "content";
+    padding: 20px;
+    gap: 32px;
     align-items: center;
 }
 
 .info-text {
-    font-size: 1.2rem;
+    font-size: 1rem;
     line-height: 1.5rem;
 
 }
 
 
-/* Mobile */
-@media (max-width: 743px) {
 
-    .main-content {
-        padding: 16px 24px;
-        grid-template-areas: "info"
-            "img"
-            "content";
-    }
-
-    .info-text {
-        font-size: 1rem;
-        line-height: 1.2rem;
-    }
-}
-
-/* Tablet */
-@media (min-width: 743px) and (max-width: 1023px) {
-
-    .main-content {
-        padding: 16px 24px;
-        grid-template-areas: "info"
-            "img"
-            "content";
-    }
-
-}
 
 
 .content-title {
@@ -252,6 +166,7 @@ header {
 /* imagen de rufus */
 .main-img {
     width: 100%;
+    max-width: 100%;
     height: auto;
     box-sizing: border-box;
     border-radius: 16px;
@@ -266,17 +181,25 @@ header {
 
 .sec-content {
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
-
-    gap: 60px;
+    gap: 32px;
     align-items: center;
 }
 
+.pareja-foto,
+.parejatexto {
+    min-width: 0;
+    width: 100%;
+}
+
 .imgpareja {
-    width: 480px;
+    width: 100%;
+    max-width: 100%;
     height: auto;
     box-sizing: border-box;
     border-radius: 16px;
+    display: block;
 
 }
 
@@ -284,6 +207,7 @@ header {
     display: flex;
     flex-direction: column;
     gap: 20px;
+
 }
 
 /* main de contacto */
@@ -297,14 +221,18 @@ header {
 
 .preguntas-content {
     display: grid;
-    gap: 24px;
-    grid-template-columns: repeat(6, 1fr);
-    padding: 60px 120px;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-        "title title title title title title"
-        "img   img   card1 card1 card2 card2"
-        "img   img   card3 card3 card4 card4"
-        "card5 card5 card5 card6 card6 card6";
+        "title"
+        "img"
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6";
+    padding: 20px;
+    gap: 24px;
 
 }
 
@@ -353,44 +281,95 @@ header {
     background-color: #FFF0F5;
 }
 
-@media (max-width: 743px) {
-    .preguntas-content {
-        padding: 16px 16px;
-        grid-template-columns: repeat(1, 1fr);
-        grid-template-areas:
-            "title "
-            "img "
-            "card1"
-            "card2"
-            "card3"
-            "card4"
-            "card5"
-            "card6";
-    }
-}
 
 /* Tablet */
-@media (min-width: 743px) and (max-width: 1023px) {
+@media (min-width: 743px) {
+    h1 {
+        font-size: 2rem;
+    }
 
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        font-size: 1.4rem;
+    }
+
+    .logo {
+        width: 64px;
+    }
+
+    .main-content,
     .preguntas-content {
-        padding: 16px 16px;
-        grid-template-columns: repeat(1, 1fr);
-        grid-template-areas:
-            "title "
-            "img "
-            "card1"
-            "card2"
-            "card3"
-            "card4"
-            "card5"
-            "card6";
+        padding: 32px;
     }
 }
 
+/* Escritorio */
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 2rem;
+    }
 
-/* main servicios */
-.reverse {
-    flex-direction: row-reverse;
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    p,
+    li,
+    a {
+        font-size: 1.1rem;
+    }
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 24px;
+    }
+
+    .menu-list {
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    .main-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "info img"
+            "content content";
+        padding: 48px 32px;
+        gap: 40px;
+    }
+
+    .sec-content {
+        flex-direction: row;
+        gap: 40px;
+    }
+
+    .sec-content>* {
+        flex: 1;
+        width: auto;
+    }
+
+    /* main servicios */
+    .reverse {
+        flex-direction: row-reverse;
+    }
+
+    .preguntas-content {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-areas:
+            "title title title title title title"
+            "img img card1 card1 card2 card2"
+            "img img card3 card3 card4 card4"
+            "card5 card5 card5 card6 card6 card6";
+        padding: 48px 32px;
+    }
 }
 
 /* footer */
