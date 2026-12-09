@@ -98,12 +98,6 @@ ul {
 .main-button {
     background-color: #B52A63;
     color: #F8E5D9;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    width: fit-content;
-    font-size: 1rem;
-    transition: all 0.5s;
 }
 
 .main-button:hover {
