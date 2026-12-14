@@ -1,0 +1,7 @@
+@mixin imagen-redondeada {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border-radius: 16px;
+}
