@@ -1,0 +1,74 @@
+@use '../utilities/mixins';
+
+.main-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "info"
+        "img"
+        "content";
+    padding: 20px;
+    gap: 32px;
+    align-items: center;
+}
+
+.info-text {
+    font-size: 1rem;
+    line-height: 1.5rem;
+
+}
+
+
+.content-title {
+    margin-top: 12px;
+}
+
+.info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    grid-area: info;
+}
+
+.content {
+    grid-area: content;
+}
+
+
+
+/* Como funciona */
+.list-como-funciona {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+/* imagen de rufus */
+.main-img {
+    @include mixins.imagen-redondeada;
+}
+
+.main-img-container {
+    grid-area: img;
+}
+
+// Media queries
+@media (min-width: 743px) {
+
+    .main-content {
+        padding: 32px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .main-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "info img"
+            "content content";
+        padding: 48px 32px;
+        gap: 40px;
+    }
+}
