@@ -1,0 +1,26 @@
+@use '../utilities/variables';
+
+// Reset.
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* Color del fondo-letras-titulos*/
+body {
+    background-color: variables.$color-fondo;
+}
+
+// Nav
+a {
+    color: variables.$color-texto;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+
+// quitar lista
+ul {
+    list-style: none;
+}
