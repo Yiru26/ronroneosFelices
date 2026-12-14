@@ -1,408 +1,351 @@
-/* Estilo de fuente */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
-
-/* configuracion global */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-
-}
-
-/* Color del fondo-letras-titulos*/
-body {
-    background-color: #faf6eE;
-}
-
-a,
-.nav-link {
-    color: #63334F;
-    text-decoration: none;
-    transition: all 0.5s;
-}
-
-.nav-link:focus {
-    box-shadow: none;
-    outline: 3px solid #63334F;
-    outline-offset: 3px;
-}
-
-/* tamaño del logo*/
-.logo {
-    width: 50px;
-    height: auto;
-    margin: 0;
-}
-
-/* titulos */
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
 h1,
 h2,
 h3 {
-    font-family: 'DM Mono', monospace;
-    color: #B52A63;
+  font-family: "DM Mono", monospace;
+  color: #b52a63;
 }
 
 h1 {
-    font-size: 1.5rem;
-    font-weight: 700;
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 
 h2 {
-    font-size: 1.3rem;
+  font-size: 1.3rem;
 }
 
 h3 {
-    font-size: 1.2rem;
+  font-size: 1.2rem;
 }
 
 /* textos */
 p,
 li,
 a {
-    font-family: 'Lora', serif;
-    color: #63334F;
-    font-size: 1rem;
+  font-family: "Lora", serif;
+  color: #63334f;
+  font-size: 1rem;
 }
 
+@media (min-width: 743px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+  h3 {
+    font-size: 1.4rem;
+  }
+}
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 2.2rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+  p,
+  li,
+  a {
+    font-size: 1.1rem;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-/* quitar lista */
+/* Color del fondo-letras-titulos*/
+body {
+  background-color: #faf6ee;
+}
+
+a {
+  color: #63334f;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
 ul {
-    list-style: none;
+  list-style: none;
 }
 
-/* header */
-/* Menu alineado verticalmente */
-.styled-navbar {
-    background-color: #F8E5D9;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    padding: 20px;
+.logo {
+  width: 50px;
+  height: auto;
+  margin: 0;
 }
 
-
-
-/* titulo y logo juntos */
 .logo-title {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-align: center;
-    min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  min-width: 0;
 }
 
-
-
-/* Main inicio*/
-.main-button {
-    background-color: #B52A63;
-    color: #F8E5D9;
+@media (min-width: 743px) {
+  .logo {
+    width: 64px;
+  }
+}
+.nav-link {
+  color: #63334f;
+  text-decoration: none;
+  transition: all 0.5s;
 }
 
-.main-button:hover {
-    background-color: #7A2855;
-    color: #FFFFFF;
+.nav-link:focus {
+  box-shadow: none;
+  outline: 3px solid #63334f;
+  outline-offset: 3px;
 }
 
-.main-button:active {
-    padding: 6px 14px;
+.styled-navbar {
+  background-color: #f8e5d9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
 }
 
-.main-button:focus {
-    outline: 3px solid #63334F;
+@media (min-width: 1024px) {
+  .styled-navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 24px;
+  }
 }
-
-
-/* Ordeno contenido del main*/
 .main-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-        "info"
-        "img"
-        "content";
-    padding: 20px;
-    gap: 32px;
-    align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "info" "img" "content";
+  padding: 20px;
+  gap: 32px;
+  align-items: center;
 }
 
 .info-text {
-    font-size: 1rem;
-    line-height: 1.5rem;
-
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
-
-
-
-
 .content-title {
-    margin-top: 12px;
+  margin-top: 12px;
 }
 
 .info {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    grid-area: info;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  grid-area: info;
 }
 
 .content {
-    grid-area: content;
+  grid-area: content;
 }
-
-
 
 /* Como funciona */
 .list-como-funciona {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
-
 
 /* imagen de rufus */
 .main-img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    box-sizing: border-box;
-    border-radius: 16px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  border-radius: 16px;
 }
 
 .main-img-container {
-    grid-area: img;
+  grid-area: img;
 }
 
-
-/* main nosotros */
-
+@media (min-width: 743px) {
+  .main-content {
+    padding: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .main-content {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "info img" "content content";
+    padding: 48px 32px;
+    gap: 40px;
+  }
+}
 .sec-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 32px;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  align-items: center;
 }
 
 .pareja-foto,
 .parejatexto {
-    min-width: 0;
-    width: 100%;
+  min-width: 0;
+  width: 100%;
 }
 
 .imgpareja {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    box-sizing: border-box;
-    border-radius: 16px;
-    display: block;
-
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  border-radius: 16px;
+  display: block;
 }
 
 .parejatexto {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-/* main de contacto */
 .list-servicios {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-/* PREGUNTAS FRECUENTES */
-
+@media (min-width: 1024px) {
+  .sec-content {
+    flex-direction: row;
+    gap: 40px;
+  }
+  .pareja-foto,
+  .parejatexto {
+    flex: 1;
+    width: auto;
+  }
+  .reverse {
+    flex-direction: row-reverse;
+  }
+}
 .preguntas-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-        "title"
-        "img"
-        "card1"
-        "card2"
-        "card3"
-        "card4"
-        "card5"
-        "card6";
-    padding: 20px;
-    gap: 24px;
-
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "title" "img" "card1" "card2" "card3" "card4" "card5" "card6";
+  padding: 20px;
+  gap: 24px;
 }
 
 .card-1 {
-    grid-area: card1;
+  grid-area: card1;
 }
 
 .card-2 {
-    grid-area: card2;
+  grid-area: card2;
 }
 
 .card-3 {
-    grid-area: card3;
+  grid-area: card3;
 }
 
 .card-4 {
-    grid-area: card4;
+  grid-area: card4;
 }
 
 .card-5 {
-    grid-area: card5;
+  grid-area: card5;
 }
 
 .card-6 {
-    grid-area: card6;
+  grid-area: card6;
 }
 
 .preguntas-title {
-    grid-area: title;
+  grid-area: title;
 }
 
 .preguntas-img {
-    grid-area: img;
+  grid-area: img;
 }
 
 .foto-preguntas {
-    display: block;
-    width: 100%;
-    height: auto;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 743px) {
+  .preguntas-content {
+    padding: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .preguntas-content {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-areas: "title title title title title title" "img img card1 card1 card2 card2" "img img card3 card3 card4 card4" "card5 card5 card5 card6 card6 card6";
+    padding: 48px 32px;
+  }
+}
+.main-button {
+  background-color: #b52a63;
+  color: #f8e5d9;
+}
+.main-button:hover {
+  background-color: #7a2855;
+  color: #ffffff;
+}
+.main-button:active {
+  padding: 6px 14px;
+}
+.main-button:focus {
+  outline: 3px solid #63334f;
 }
 
 .preguntas-card {
-    border: 1px solid #B52A63;
-    padding: 16px;
-    border-radius: 16px;
-    background-color: #FFF0F5;
+  border: 1px solid #b52a63;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #fff0f5;
 }
 
-
-/* Tablet */
-@media (min-width: 743px) {
-    h1 {
-        font-size: 2rem;
-    }
-
-    h2 {
-        font-size: 1.8rem;
-    }
-
-    h3 {
-        font-size: 1.4rem;
-    }
-
-    .logo {
-        width: 64px;
-    }
-
-    .main-content,
-    .preguntas-content {
-        padding: 32px;
-    }
-}
-
-/* Escritorio */
-@media (min-width: 1024px) {
-    h1 {
-        font-size: 2rem;
-    }
-
-    h2 {
-        font-size: 2.2rem;
-    }
-
-    h3 {
-        font-size: 1.5rem;
-    }
-
-    p,
-    li,
-    a {
-        font-size: 1.1rem;
-    }
-
-    .styled-navbar {
-        flex-direction: row;
-        justify-content: space-between;
-        padding: 24px;
-    }
-
-
-
-    .main-content {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        grid-template-areas:
-            "info img"
-            "content content";
-        padding: 48px 32px;
-        gap: 40px;
-    }
-
-    .sec-content {
-        flex-direction: row;
-        gap: 40px;
-    }
-
-    .pareja-foto,
-    .parejatexto {
-        flex: 1;
-        width: auto;
-    }
-
-    /* main servicios */
-    .reverse {
-        flex-direction: row-reverse;
-    }
-
-    .preguntas-content {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-        grid-template-areas:
-            "title title title title title title"
-            "img img card1 card1 card2 card2"
-            "img img card3 card3 card4 card4"
-            "card5 card5 card5 card6 card6 card6";
-        padding: 48px 32px;
-    }
-}
-
-/* Carrusel de foto */
 .carousel-caption {
-    background-color: #FFFFFFCC;
-    padding: 16px;
-    border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 16px;
+  border-radius: 8px;
 }
-
 .carousel-caption h5,
 .carousel-caption p {
-    color: #000000;
+  color: #000000;
 }
 
-/* footer */
 .redes {
-    width: 50px;
-    height: auto;
+  width: 50px;
+  height: auto;
 }
 
 .redes-list {
-    display: flex;
-    gap: 16px;
+  display: flex;
+  gap: 16px;
 }
 
 .redes-list a {
-    font-weight: 600;
-
+  font-weight: 600;
 }
 
 footer {
-    display: flex;
-    background-color: #F8E5D9;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    padding: 16px;
+  display: flex;
+  background-color: #f8e5d9;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
 }
+
+/*# sourceMappingURL=styles.css.map */
