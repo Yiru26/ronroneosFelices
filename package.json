@@ -1,0 +1,20 @@
+{
+  "name": "ronroneos-felices",
+  "version": "1.0.0",
+  "description": "Sitio web de cuidado de gatos realizado para el curso de Desarrollo Web.",
+  "homepage": "https://github.com/Yiru26/ronroneosFelices#readme",
+  "bugs": {
+    "url": "https://github.com/Yiru26/ronroneosFelices/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yiru26/ronroneosFelices.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "watch": "sass --watch scss/main.scss:styles/styles.css"
+  }
+}

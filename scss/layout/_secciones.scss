@@ -1,0 +1,52 @@
+@use '../utilities/mixins';
+
+.sec-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    align-items: center;
+}
+
+.pareja-foto,
+.parejatexto {
+    min-width: 0;
+    width: 100%;
+}
+
+.imgpareja {
+    @include mixins.imagen-redondeada;
+    display: block;
+}
+
+.parejatexto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+// Lista de servicios 
+.list-servicios {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+// mediaqueries
+@media (min-width: 1024px) {
+    .sec-content {
+        flex-direction: row;
+        gap: 40px;
+    }
+
+    .pareja-foto,
+    .parejatexto {
+        flex: 1;
+        width: auto;
+    }
+
+    .reverse {
+        flex-direction: row-reverse;
+    }
+}

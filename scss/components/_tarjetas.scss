@@ -1,0 +1,8 @@
+@use '../utilities/variables';
+
+.preguntas-card {
+    border: 1px solid variables.$color-acento;
+    padding: 16px;
+    border-radius: 16px;
+    background-color: variables.$color-fondo-tarjeta;
+}

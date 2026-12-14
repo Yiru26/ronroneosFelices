@@ -1,0 +1,74 @@
+// Grillas de preguntas  
+.preguntas-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "title"
+        "img"
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6";
+    padding: 20px;
+    gap: 24px;
+
+}
+
+.card-1 {
+    grid-area: card1;
+}
+
+.card-2 {
+    grid-area: card2;
+}
+
+.card-3 {
+    grid-area: card3;
+}
+
+.card-4 {
+    grid-area: card4;
+}
+
+.card-5 {
+    grid-area: card5;
+}
+
+.card-6 {
+    grid-area: card6;
+}
+
+.preguntas-title {
+    grid-area: title;
+}
+
+.preguntas-img {
+    grid-area: img;
+}
+
+.foto-preguntas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+// mediaqueries
+@media (min-width: 743px) {
+    .preguntas-content {
+        padding: 32px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .preguntas-content {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-areas:
+            "title title title title title title"
+            "img img card1 card1 card2 card2"
+            "img img card3 card3 card4 card4"
+            "card5 card5 card5 card6 card6 card6";
+        padding: 48px 32px;
+    }
+}

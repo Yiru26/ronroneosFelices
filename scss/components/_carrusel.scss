@@ -1,0 +1,12 @@
+@use '../utilities/variables';
+
+.carousel-caption {
+    background-color: variables.$color-fondo-carrusel;
+    padding: 16px;
+    border-radius: 8px;
+
+    h5,
+    p {
+        color: variables.$color-texto-carrusel;
+    }
+}
