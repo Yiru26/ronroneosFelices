@@ -1,0 +1,19 @@
+@use '../utilities/variables';
+
+.main-button {
+    background-color: variables.$color-acento;
+    color: variables.$color-fondo-nav-footer;
+
+    &:hover {
+        background-color: variables.$color-boton-hover;
+        color: variables.$color-blanco;
+    }
+
+    &:active {
+        padding: 6px 14px;
+    }
+
+    &:focus {
+        outline: 3px solid variables.$color-texto;
+    }
+}
